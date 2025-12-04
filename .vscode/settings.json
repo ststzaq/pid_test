@@ -1,0 +1,8 @@
+// .vscode/settings.json
+{
+  // 1. 新建/打开文件时，VS Code 优先用 gb2312 解析
+  "files.encoding": "gb2312",
+
+  // 2. 保存时强制用 gb2312 写盘（即使文件原来是 utf-8）
+  "files.writeEncoding": "gb2312"
+}
